@@ -38,7 +38,7 @@ function update_script() {
     msg_ok "Stopped Viritin"
 
     msg_info "Updating Viritin"
-    CLEAN_INSTALL=1 CLEAN_INSTALL_KEEP="config cache db" fetch_and_deploy_gh_release "viritin" "ollisulopuisto/viritin" "prebuild" "latest" "/opt/viritin" "viritin-*-$(arch_resolve)-linux.tar.gz"
+    CLEAN_INSTALL=1 CLEAN_INSTALL_KEEP="config cache db" fetch_and_deploy_gh_release "viritin" "ollisulopuisto/viritin" "prebuild" "latest" "/opt/viritin" "viritin-*-x86_64-linux.tar.gz"
     msg_ok "Updated Viritin"
 
     msg_info "Starting Viritin"

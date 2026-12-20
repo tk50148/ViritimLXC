@@ -14,7 +14,7 @@ network_check
 update_os
 
 msg_info "Installing Viritin"
-fetch_and_deploy_gh_release "viritin" "ollisulopuisto/viritin" "prebuild" "latest" "/opt/viritin" "viritin-*-$(arch_resolve)-linux.tar.gz"
+fetch_and_deploy_gh_release "viritin" "ollisulopuisto/viritin" "prebuild" "latest" "/opt/viritin" "viritin-*-x86_64-linux.tar.gz"
 msg_ok "Installed Viritin"
 
 msg_info "Configuring Viritin"
