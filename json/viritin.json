@@ -1,0 +1,51 @@
+{
+  "name": "Viritin",
+  "slug": "viritin",
+  "categories": [
+    13
+  ],
+  "date_created": "2026-12-20",
+  "type": "ct",
+  "updateable": true,
+  "privileged": false,
+  "interface_port": 80,
+  "documentation": "https://github.com/ollisulopuisto/viritin/blob/master/doc/STANDALONE.md",
+  "website": "https://github.com/ollisulopuisto/viritin",
+  "repository": "https://github.com/ollisulopuisto/viritin",
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "platforms": [
+    "pve"
+  ],
+  "description": "Self-hosted vTuner-compatible internet radio directory for AV receivers.",
+  "install_methods": [
+    {
+      "type": "default",
+      "script": "ct/viritin.sh",
+      "config_path": "/opt/viritin/viritin.ini",
+      "resources": {
+        "cpu": 1,
+        "ram": 256,
+        "hdd": 4,
+        "os": "Debian",
+        "version": "13"
+      }
+    }
+  ],
+  "default_credentials": {
+    "username": null,
+    "password": null
+  },
+  "notes": [
+    {
+      "text": "Reserve a static IP for this container and point *.vtuner.com in AdGuard Home to that IP.",
+      "type": "info"
+    },
+    {
+      "text": "Viritin listens directly on TCP port 80. Its built-in DNS service is disabled because AdGuard Home provides DNS.",
+      "type": "info"
+    }
+  ]
+}
